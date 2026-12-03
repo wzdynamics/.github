@@ -4,6 +4,10 @@ WZ Dynamics provides engineering consulting and simulation-driven solutions for 
 
 Our expertise spans modeling, simulation, systems engineering, and software development, with a focus on automotive, robotics, automation, and advanced engineering applications. We help organizations analyze system behavior, evaluate design alternatives, and make informed engineering decisions through rigorous simulation and validation methodologies.
 
+Demo Hub:
+
+- __Reduced Model for Vehicle Dynamics__: https://github.com/wzdynamics/wz-demos.git 
+
 ## Core Capabilities
 
 - Modeling & Simulation
