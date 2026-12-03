@@ -31,7 +31,7 @@ For technical discussions, feature requests, or general inquiries, use GitHub Di
 
 For consulting, commercial, or private inquiries:
 
-- **Email:** guoyin.zhao2015@gmail.com
+- **Email:** wz.team@outlook.com
 
 ---
 
