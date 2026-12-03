@@ -6,7 +6,7 @@ Our expertise spans modeling, simulation, systems engineering, and software deve
 
 Demo Hub:
 
-- __Reduced Model for Vehicle Dynamics__: https://github.com/wzdynamics/wz-demos.git 
+- __[Reduced Model for Vehicle Dynamics](https://wzdynamics.github.io/wz-demos/vehicle_dynamics/)__
 
 ## Core Capabilities
 
